@@ -1,0 +1,53 @@
+body{
+font-family: Arial, Helvetica, sans-serif;
+background-image: url(assets/.img/planeta-terra-e1586467949319.webp);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+margin: 0;
+padding: 0;
+
+}
+
+.container{
+max-width: 500px;
+margin: 60px auto;
+padding: 20px;
+background-color: #ffffffcc;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgb(0, 0, 0)
+}
+
+input{
+  width: 95%;
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: 1px solid #ff0000;
+  outline: none;
+  
+}
+
+button{
+  margin-top: 12px;
+  width: 100%;
+  padding: 12px;
+  background-color: #7a7a7a;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+
+button:hover{
+  background-color: #4b4b4b;
+}
+
+.result{
+  margin-top: 20px;
+  padding: 14px;
+  background-color: #e9ecef;
+  border-radius: 8px;
+}
